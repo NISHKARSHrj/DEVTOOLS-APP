@@ -1,0 +1,158 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+body{
+        background-color: rgb(255, 255, 255);
+        font-family: Arial, sans-serif;
+    }
+    .calculator_card{
+        width: 500px;
+        height: auto;
+        margin: 50px auto;
+        padding: 20px;
+        border: 1px solid #ccc;
+        border-radius: 10px;
+        background-color: #f9f9f9;
+    
+    }
+    #content{
+        display: flex;
+        justify-content: space-around;
+        /* align-items: ; */
+        
+    }
+.h1{
+    margin-top: 20px;
+    color: #000000;
+    text-align: center;
+}
+h2{
+        text-align: center;
+        padding: 20px;
+        /* color: #f9f9f9; */
+}
+    .input_sec{
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+        justify-content: center;
+        align-items: center;
+    
+    
+    }
+    input{
+        font-size: 15px;
+        text-transform: uppercase;
+        text-align: center;
+        width: 300px;
+        height: 40px;
+        border-radius: 10px;
+        border-color: black;
+    }
+    select{
+        font-size: 15px;
+        text-transform: uppercase;
+        text-align: center;
+        width: 300px;
+        height: 40px;
+        border-radius: 10px;   
+        border-color: black;
+    }
+    option{
+        border-radius: 10px;
+    }
+    
+    .buttons{
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        /* width: 300px; */
+        gap: 10px;
+    }
+    
+    button{
+        margin-top: 10px;
+        width: 145px;
+        border-radius: 10px;
+        height: 40px;
+    }
+    
+    h3{
+        margin: 30px;
+        text-align: center;
+        /* : 10px; */
+    }
+
+
+#passwordgen{
+    width: 500px;
+        height: auto;
+        margin: 50px auto;
+        padding: 20px;
+        border: 1px solid #ccc;
+        border-radius: 10px;
+        background-color: #f9f9f9;
+}
+#length{
+    text-align: center;
+    font-size: 11px;
+    
+    
+}
+#password-result{
+    margin: 10px;
+    margin-top: 20px;
+    background-color: grey;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+#gen_up{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+#gen_down{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+#generated_pass{
+    margin: 35px;
+    justify-content: center;
+    align-items: center;
+}
+.box {
+    max-width: 700px;
+    margin: 20px auto;
+}   
+.history-actions {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 15px;
+}
+
+#history {
+    margin-top: 10px;
+    padding: 0;
+}
+
+#history li {
+    background: #444;
+    padding: 12px;
+    margin: 8px 0;
+    border-radius: 8px;
+    color: white;
+    text-align: center;
+}
+button {
+    transition: 0.2s;
+}
+
+button:hover {
+    transform: scale(1.05);
+}

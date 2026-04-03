@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="/static/style.css">
+    <title>DEVTOOLS</title>
+</head>
+<body>
+    <header>
+        <h1 class="h1">DEVTOOLS APP</h1>
+    </header>
+    <div id="content">
+
+        <div class="calculator_card">
+            <h2>
+                CALCULATOR
+            </h2>
+            <div class="input_sec">
+                <input type="number" id="num1" placeholder="Enter number 1">
+                <input type="number" id="num2" placeholder="Enter number 2">
+                
+                <select id="operation">
+                    <option value="Choose">Select operation</option>
+                    <option value="ADD">ADD</option>
+                    <option value="SUBTRACT">SUBTRACT</option>
+                    <option value="MULTIPLY">MULTIPLY</option>
+                    <option value="DIVIDE">DIVIDE</option>
+                </select>
+            </div>
+            <div class="buttons">
+                <button onclick="get_calculation()">RESULT</button>
+                <button onclick="location.reload()">CLEAR</button>
+            </div>
+            <h3 id="result">RESULT WILL APPEAR HERE</h3>
+        </div>
+        
+        
+        <!-- password generator -->
+        
+        <div id="passwordgen">
+            <h2>PASSWORD GENERATOR</h2>
+            <input type="number" name="" id="length" placeholder="Enter length of your password (default: 12)">
+            <button onclick="password_gen()">GENERATE</button>
+            <div id="password-result">
+                <div id="gen_up">
+                    <small>Password</small>
+                    <button id="copy" onclick="copy()">copy</button>
+                </div>
+                <div id="gen_down">
+                    <input type="text" readonly id="generated_pass" >
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="box">
+        <h2>
+            HISTORY
+        </h2>
+        <div class="history-actions">
+            <button onclick="load_history()">
+                GET HISTORY
+            </button>
+            <button onclick="clear_history()">
+                CLEAR HISTORY
+            </button>
+        </div>
+        <ul id="history">
+
+        </ul>
+    </div>
+        
+    <script src="/static/script.js"></script>
+</body>
+</html>
